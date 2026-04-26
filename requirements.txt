@@ -1,0 +1,8 @@
+flask
+langchain
+langchain-google-genai
+pinecone-client
+pypdf
+python-dotenv
+langchain-community
+langchain-pinecone
